@@ -1,7 +1,8 @@
 {
 	"extension": ["ts"],
 	"spec": "tests/**/*.spec.ts",
-	"require": ["ts-node/esm", "tests/fixtures.ts"],
+	"require": ["tests/fixtures.ts"],
+	"node-option": ["import=tsx"],
 	"timeout": 25000,
 	"exit": true
 }
